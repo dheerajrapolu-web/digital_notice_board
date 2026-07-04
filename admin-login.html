@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="Landing">
+
+<div class="container">
+
+    <div class="Heading">
+        <h1>Admin Login</h1>
+    </div>
+
+    <form id="admin-form">
+
+        <div class="inputs">
+            <label>Username</label>
+            <input type="text" id="admin-uname" required>
+        </div>
+
+        <div class="inputs">
+            <label>Password</label>
+            <input type="password" id="admin-pass" required>
+        </div>
+
+        <button class="b1 login" type="submit">
+            Login
+        </button>
+
+        <a href="admin-singup.html">
+    <button type="button" class="b1 login">
+        Sign Up
+    </button>
+</a>
+
+        <a href="index.html">
+            <button type="button" class="b1 login">
+                Back
+            </button>
+        </a>
+
+    </form>
+
+</div>
+
+<script>
+
+
+document.getElementById("admin-form")
+.addEventListener("submit", function(e){
+
+    e.preventDefault();
+
+    let username =
+    document.getElementById("admin-uname").value;
+
+    let password =
+    document.getElementById("admin-pass").value;
+
+    let admin =
+    JSON.parse(localStorage.getItem("adminUser"));
+
+    if (
+        admin &&
+        admin.username === username &&
+        admin.password === password
+    ) {
+        localStorage.setItem("adminLoggedIn", "true");
+        window.location.href = "admin-dashboard.html";
+    }
+    else {
+        alert("Invalid Credentials");
+    }
+
+});
+
+</script>
+
+</body>
+</html>

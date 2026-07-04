@@ -1,0 +1,242 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    min-height:100vh;
+}
+
+.Landing{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#667eea,#764ba2);
+}
+
+.container{
+    width:400px;
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+.Heading{
+    text-align:center;
+    margin-bottom:25px;
+}
+
+.Heading h1{
+    color:#333;
+}
+
+.buttons{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+}
+
+.b1{
+    padding:12px 25px;
+    border:none;
+    border-radius:10px;
+    background:#667eea;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.b1:hover{
+    background:#4f63d2;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.inputs{
+    display:flex;
+    flex-direction:column;
+}
+
+.inputs label{
+    margin-bottom:5px;
+    font-weight:600;
+}
+
+.inputs input{
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+.login{
+    width:100%;
+}
+
+.admin-body,
+.student-body{
+    background:#f4f6fb;
+    padding:20px;
+}
+
+.head{
+    background:#667eea;
+    color:white;
+    text-align:center;
+    padding:20px;
+    border-radius:15px;
+    margin-bottom:20px;
+}
+
+.admin-container{
+    max-width:1000px;
+    margin:auto;
+}
+
+.notice-form-card,
+.notice-form-card2{
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    margin-bottom:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.form-group{
+    margin-bottom:15px;
+}
+
+input,
+select,
+textarea{
+    width:100%;
+    padding:10px;
+    border-radius:8px;
+    border:1px solid #ccc;
+}
+
+textarea{
+    resize:none;
+    min-height:100px;
+}
+
+.btn{
+    padding:10px 20px;
+    background:#667eea;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.btn:hover{
+    background:#4f63d2;
+}
+
+.notice-section{
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    margin-bottom:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+#notice-container div,
+#archive-container div,
+#student-container div{
+    background:#eef2ff;
+    padding:15px;
+    margin-bottom:15px;
+    border-radius:10px;
+}
+
+#notice-container button,
+#archive-container button,
+#student-container button{
+    margin-top:10px;
+    padding:8px 15px;
+    border:none;
+    border-radius:6px;
+    background:#dc3545;
+    color:white;
+    cursor:pointer;
+}
+
+#student-container{
+    max-width:1000px;
+    margin:auto;
+}
+
+.search-bar{
+    display:flex;
+    gap:10px;
+    margin-bottom:15px;
+}
+
+.logout{
+    background:#dc3545;
+}
+
+.logout:hover{
+    background:#b52b38;
+}
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #34167a;
+}
+
+.container {
+    width: 350px;
+    margin: 60px auto;
+    padding: 25px;
+    padding-top:30px;
+    margin-top:120px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px gray;
+}
+
+.heading {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.inputs {
+    margin-bottom: 15px;
+}
+
+.inputs label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.inputs input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.login {
+    width: 100%;
+    padding: 10px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.login:hover {
+    background-color: #0056b3;
+}

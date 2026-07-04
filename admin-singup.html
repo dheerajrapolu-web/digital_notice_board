@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Sign Up</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="Landing">
+
+<div class="container">
+
+    <div class="Heading">
+        <h1>Admin Sign Up</h1>
+    </div>
+
+    <form id="signup-form">
+
+        <div class="inputs">
+            <label>Username</label>
+            <input type="text" id="username" required>
+        </div>
+
+        <div class="inputs">
+            <label>Password</label>
+            <input type="password" id="password" required>
+        </div>
+
+        <div class="inputs">
+            <label>Confirm Password</label>
+            <input type="password" id="confirmPassword" required>
+        </div>
+
+        <button class="b1 login" type="submit">
+            Register
+        </button>
+
+    </form>
+
+</div>
+
+<script>
+
+document.getElementById("signup-form")
+.addEventListener("submit", function(e){
+
+    e.preventDefault();
+
+    let username =
+    document.getElementById("username").value;
+
+    let password =
+    document.getElementById("password").value;
+
+    let confirmPassword =
+    document.getElementById("confirmPassword").value;
+
+    if(password !== confirmPassword)
+    {
+        alert("Passwords do not match");
+        return;
+    }
+
+    localStorage.setItem(
+        "adminUser",
+        JSON.stringify({
+            username: username,
+            password: password
+        })
+    );
+
+    alert("Admin Registration Successful");
+
+    window.location.href = "admin-login.html";
+
+});
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="Landing">
+
+<div class="container">
+
+    <div class="Heading">
+        <h1>Student Login</h1>
+    </div>
+
+    <form id="student-form">
+
+        <div class="inputs">
+            <label>Username</label>
+            <input type="text" id="student-uname" required>
+        </div>
+
+        <div class="inputs">
+            <label>Password</label>
+            <input type="password" id="student-pass" required>
+        </div>
+
+        <button class="b1 login" type="submit">
+            Login
+        </button>
+
+        <a href="student-signup.html">
+            <button type="button" class="b1 login">
+                Sign Up
+            </button>
+        </a>
+
+        <a href="index.html">
+            <button type="button" class="b1 login">
+                Back
+            </button>
+        </a>
+
+    </form>
+
+</div>
+
+<script>
+
+document.getElementById("student-form")
+.addEventListener("submit",function(e){
+
+    e.preventDefault();
+
+    let username =
+    document.getElementById("student-uname").value;
+
+    let password =
+    document.getElementById("student-pass").value;
+
+    let students =
+    JSON.parse(localStorage.getItem("students"))
+    || [];
+
+    let found =
+    students.find(
+        s =>
+        s.username===username &&
+        s.password===password
+    );
+
+    if(found)
+    {
+        localStorage.setItem(
+            "studentLoggedIn",
+            "true"
+        );
+
+        window.location.href =
+        "student-dashboard.html";
+    }
+    else
+    {
+        alert("Invalid Credentials");
+    }
+
+});
+
+</script>
+
+</body>
+</html>
